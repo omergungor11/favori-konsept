@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "TIGRIS · Instinct, in Its Rarest Form",
+  "short_name": "TIGRIS",
+  "description": "A gold, ruby and diamond design concept.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#20060e",
+  "theme_color": "#20060e",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
