@@ -1,5 +1,5 @@
 // Navigation is network-first; deploy updates never auto-reload an active visit.
-const CACHE = "tigris-offline-v4";
+const CACHE = "orsa-offline-v4";
 const OFFLINE = new URL("./offline.html", self.registration.scope).href;
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -23,7 +23,7 @@ self.addEventListener("activate", (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((key) => key.startsWith("tigris-offline-") && key !== CACHE)
+            .filter((key) => key.startsWith("orsa-offline-") && key !== CACHE)
             .map((key) => caches.delete(key)),
         ),
       )

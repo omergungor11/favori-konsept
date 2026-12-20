@@ -94,7 +94,7 @@ export function EditorialChapters() {
         <div className="lookbook__pin" id="lookbook-pin">
           <div className="lookbook__slides" id="lookbook-slides">
             <figure className="lookbook__slide is-active">
-              <PortraitPhoto portrait="hunt" landscape="tigris-hunt-editorial" alt="The Hunt · gold and ruby jewelry worn against burgundy silk" />
+              <PortraitPhoto portrait="hunt" landscape="orsa-hunt-editorial" alt="The Hunt · gold and ruby jewelry worn against burgundy silk" />
             </figure>
           </div>
           <header className="lookbook__head">
@@ -110,16 +110,16 @@ export function EditorialChapters() {
 
       <section className="heritage" id="heritage">
         <h2 className="heritage__word">
-          BORN<span className="heritage__image" id="heritage-image"><PortraitPhoto portrait="atelier" landscape="tigris-atelier-hands" alt="The goldsmith's bench" /></span>DARK
+          BORN<span className="heritage__image" id="heritage-image"><PortraitPhoto portrait="atelier" landscape="orsa-atelier-hands" alt="The goldsmith's bench" /></span>DARK
         </h2>
         <p className="heritage__story">
-          In the imagined world of TIGRIS, a goldsmith returns to the river after dark.
+          In the imagined world of ORSA, a goldsmith returns to the river after dark.
           The tiger has vanished. Its reflection remains in memory: a curve, a flash of red, a broken line of light.
           Gold holds the curve. Ruby gives it depth. Diamond carries the light.
           Six pieces grow from that one encounter—each with an instinct of its own.
         </p>
         <div className="heritage__full" id="heritage-full" aria-hidden="true">
-          <PortraitPhoto portrait="atelier" landscape="tigris-atelier-hands" alt="" />
+          <PortraitPhoto portrait="atelier" landscape="orsa-atelier-hands" alt="" />
         </div>
       </section>
     </>

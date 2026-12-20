@@ -1,22 +1,20 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import "./study.css";
 
-const title = "TIGRIS · Instinct, in Its Rarest Form";
+const title = "ORSA · Instinct, in Its Rarest Form";
 const description =
-  "Maison Tigris. Sculptural high jewellery in gold, rubies and diamonds. Discover the collection and explore a private viewing.";
+  "Maison Orsa. Sculptural high jewellery in gold, rubies and diamonds. Discover the collection and explore a private viewing.";
 
 export const metadata: Metadata = {
   title,
   description,
-  authors: [{ name: "Loro Labs", url: "https://lorolabs.ai" }],
-  applicationName: "TIGRIS",
+  applicationName: "ORSA",
   manifest: "/manifest.webmanifest",
-  icons: { icon: "/icons/icon-192.png", apple: "/icons/icon-192.png" },
+  icons: { icon: [{ url: "/icons/icon.svg", type: "image/svg+xml" }, { url: "/icons/icon-192.png", sizes: "192x192" }], apple: "/icons/icon-192.png" },
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "TIGRIS",
+    title: "ORSA",
   },
 };
 

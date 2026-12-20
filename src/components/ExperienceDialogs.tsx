@@ -6,11 +6,11 @@ export function ExperienceDialogs() {
     <>
       <dialog className="editorial-film" id="editorial-film" aria-labelledby="editorial-film-title" aria-describedby="editorial-film-description" data-lenis-prevent="" data-sound-handled="">
         <div className="editorial-film__bar">
-          <h2 id="editorial-film-title" tabIndex={-1} autoFocus>The Hunt <span>· A TIGRIS film</span></h2>
+          <h2 id="editorial-film-title" tabIndex={-1} autoFocus>The Hunt <span>· A ORSA film</span></h2>
           <button id="close-film" type="button" aria-label="Close film">Close <span aria-hidden="true">×</span></button>
         </div>
         <p className="sr-only" id="editorial-film-description">A 30-second journey through the collection and its craftsmanship. Instrumental music; no dialogue.</p>
-        <video id="editorial-video" controls playsInline preload="none" disablePictureInPicture poster="/assets/tigris-hunt-editorial.webp" aria-label="The Hunt — TIGRIS editorial film" />
+        <video id="editorial-video" controls playsInline preload="none" disablePictureInPicture poster="/assets/orsa-hunt-editorial.webp" aria-label="The Hunt — ORSA editorial film" />
         <p className="editorial-film__status" id="film-status" role="status" hidden />
         <button className="editorial-film__retry" id="retry-film" type="button" hidden>Try again</button>
       </dialog>
@@ -21,7 +21,7 @@ export function ExperienceDialogs() {
           <img width={1456} height={816} className="product-overlay__img" id="product-img" src="/assets/collection-v2/stripe-1.webp" alt="" loading="lazy" />
         </figure>
         <div className="product-overlay__info" id="product-info" data-lenis-prevent="">
-          <p className="eyebrow eyebrow--gold">Maison Tigris</p>
+          <p className="eyebrow eyebrow--gold">Maison Orsa</p>
           <h3 className="product-overlay__name" id="product-name" />
           <p className="product-overlay__desc" id="product-desc" />
           <p className="product-overlay__price" id="product-price" />
@@ -70,11 +70,11 @@ export function ExperienceDialogs() {
       <dialog className="install-dialog" id="install-dialog" aria-labelledby="install-title">
         <form method="dialog"><button aria-label="Close installation instructions">×</button></form>
         <p className="eyebrow eyebrow--gold">Keep the collection close</p>
-        <h2 id="install-title">TIGRIS, on your home screen.</h2>
+        <h2 id="install-title">ORSA, on your home screen.</h2>
         <p>On iPhone or iPad, open this page in Safari, tap Share, then Add to Home Screen.</p>
         <p>On Android or desktop, use Install app in your browser menu when available.</p>
       </dialog>
-      <button id="app-update" className="app-update" hidden>Update available · reload TIGRIS</button>
+      <button id="app-update" className="app-update" hidden>Update available · reload ORSA</button>
     </>
   );
 }

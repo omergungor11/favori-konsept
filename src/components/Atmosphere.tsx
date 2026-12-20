@@ -15,7 +15,7 @@ export function Atmosphere() {
             fontFamily: "serif",
           }}
         >
-          TIGRIS · Please enable JavaScript to enter the collection.
+          ORSA · Please enable JavaScript to enter the collection.
         </p>
       </noscript>
       <div className="preloader" id="preloader" aria-hidden="true">
@@ -23,13 +23,13 @@ export function Atmosphere() {
         <div className="preloader__flash" id="preloader-flash" />
         <div className="preloader__lid preloader__lid--top" />
         <div className="preloader__lid preloader__lid--bottom" />
-        <p className="preloader__word">TIGRIS</p>
+        <p className="preloader__word">ORSA</p>
       </div>
       <div className="grain" aria-hidden="true" />
       <canvas className="webgl" id="webgl" aria-hidden="true" />
       <audio
         id="ambience"
-        src="/audio/tigris-moonlit-waters-loop.mp3"
+        src="/audio/orsa-moonlit-waters-loop.mp3"
         loop
         preload="none"
       />
