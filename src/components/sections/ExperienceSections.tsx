@@ -58,7 +58,7 @@ function Closing() {
               <button className="footer__appointment" data-appointment="">Arrange a private viewing</button>
             </div>
             <div className="footer__studio">
-              <p className="footer__credit">A fictional concept study. No data is collected.</p>
+              <p className="footer__credit">A fictional concept study by <a href="https://www.pitonstudios.com/en" target="_blank" rel="noopener">Piton</a>. No data is collected.</p>
             </div>
             <div className="footer__utility">
               <p>© 2026 Maison Orsa</p>
